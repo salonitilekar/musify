@@ -1,0 +1,73 @@
+/* Import Spotify's Circular font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-spotify-dark-gray text-spotify-text-light font-spotify;
+    font-family: 'Inter', 'Circular', 'Helvetica', 'Arial', sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Custom scrollbar styling */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #404040;
+    border-radius: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
+  /* Button styles */
+  .btn-primary {
+    @apply bg-spotify-green hover:bg-spotify-green-dark text-white font-semibold py-2 px-4 rounded-full transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border border-white hover:bg-white hover:text-black text-white font-semibold py-2 px-4 rounded-full transition-all duration-200;
+  }
+  
+  .btn-ghost {
+    @apply bg-transparent hover:bg-white hover:bg-opacity-10 text-white font-semibold py-2 px-4 rounded-full transition-all duration-200;
+  }
+  
+  /* Card styles */
+  .card {
+    @apply bg-spotify-light-gray hover:bg-spotify-lighter-gray transition-colors duration-200 rounded-lg p-4 cursor-pointer;
+  }
+  
+  /* Input styles */
+  .input {
+    @apply bg-spotify-light-gray border border-spotify-lighter-gray rounded-md px-3 py-2 text-white placeholder-spotify-text-gray focus:outline-none focus:ring-2 focus:ring-spotify-green focus:border-transparent;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #1db954, #1ed760);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .bg-gradient-spotify {
+    background: linear-gradient(135deg, #1db954, #1ed760);
+  }
+}

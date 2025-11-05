@@ -1,0 +1,22 @@
+# Audio Files Placeholder
+
+This directory should contain sample audio files for development.
+
+For testing purposes, you can:
+1. Add MP3 files to this directory
+2. Update the mockData.ts file to reference the actual audio files
+3. Or use online audio URLs for testing
+
+Example audio files needed:
+- blinding-lights.mp3
+- levitating.mp3
+- shape-of-you.mp3
+- bad-guy.mp3
+- gods-plan.mp3
+- save-your-tears.mp3
+- dont-start-now.mp3
+- perfect.mp3
+
+Note: For production, you would integrate with a real music streaming API.
+
+
